@@ -1,0 +1,11 @@
+<script>
+    var salario = prompt("Digite seu salario: ");
+    alert(salario);
+    var aumento = prompt("Digite o valor da porcentagem: ");
+
+    salario = parseFloat(salario);
+    aumento = parseFloat(aumento);
+
+    var novoSalario  = salario + (salario * (aumento / 100));
+    alert("Seu novo salario será: "+novoSalario.toFixed(2));
+</script>
